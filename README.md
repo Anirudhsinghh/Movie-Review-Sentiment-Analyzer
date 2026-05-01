@@ -62,7 +62,10 @@ Best Model: Logistic Regression — chosen for highest accuracy, strong precisio
 
 -------------------------------------------------------------
 # Clone the repository
+git clone Clone the repository
 git clone https://github.com/yourusername/movie-sentiment-analyzer
+
+
 
 # Install dependencies
 pip install -r requirements.txt
