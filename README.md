@@ -5,7 +5,7 @@ A machine learning web application that analyzes movie reviews and predicts whet
 -------------------------------------------------------------
 
 🚀 Live Demo
-👉 Click here to try the app ← Add your Streamlit link here
+👉 Click here to try the app ← https://movie-review-sentiment-analyzer-e7crlrwd9omsaknzrkjv7t.streamlit.app/
 -------------------------------------------------------------
 
 🛠️ Tech Stack
@@ -63,7 +63,7 @@ Best Model: Logistic Regression — chosen for highest accuracy, strong precisio
 -------------------------------------------------------------
 # Clone the repository
 git clone Clone the repository
-git clone https://github.com/yourusername/movie-sentiment-analyzer
+[git clone https://github.com/yourusername/movie-sentiment-analyzer](https://movie-review-sentiment-analyzer-e7crlrwd9omsaknzrkjv7t.streamlit.app/)
 
 
 
